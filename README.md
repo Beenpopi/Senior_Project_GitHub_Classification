@@ -1,3 +1,6 @@
+Google Sheet : [https://docs.google.com/spreadsheets/d/1lQ5iyib3_7gRbZ4Lzf16xgkQizOaK7FuLIgXa0tXUA0/edit?usp=sharing]
+
+
 # Work-based role rules for personal GitHub accounts (AlgoImpact, 7 roles)
 
 *December 11, 2026. Inputs: the Dec 4 exploratory run (artifacts in project proj_51daec7cf220) plus new collection C1–C5 approved at Step 0. All numbers below are computed by the scripts listed in Section 10 from saved data.*
